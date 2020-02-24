@@ -1,4 +1,4 @@
-Upgrade CentOS 7 kernel using RHEL repository.
+Upgrade CentOS 7/8 kernel with RHEL repository.
 
 `bash <(curl -s -L https://git.io/JvGvL)`
 
