@@ -1,4 +1,4 @@
-Set a random 4 digit ssh port.
+Set a random 4-digit ssh port.
 
 `bash <(curl -s -L https://git.io/JvEx8)`
 
